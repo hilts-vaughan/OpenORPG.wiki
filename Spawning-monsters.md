@@ -1,0 +1,1 @@
+`MonsterSpawnSet` is used inside of OpenORPG to create monster spawns. 
