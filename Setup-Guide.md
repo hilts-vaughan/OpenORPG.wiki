@@ -1,6 +1,6 @@
 # Dependencies
 
-Make sure you have all of the following installed before proceeding, you will need them to run the source code. Note: While Visual Studio is not explicitly needed to compile some things, it is the only **supported ** IDE by the team.
+Make sure you have all of the following installed before proceeding, you will need them to run the source code. Note: While Visual Studio is not explicitly needed to compile some things, it is the only **supported** IDE by the team.
 
 * [Visual Studio 2013](http://www.microsoft.com/en-ca/download/details.aspx?id=40787)
 * [Visual Studio Web Essentials](http://visualstudiogallery.msdn.microsoft.com/56633663-6799-41d7-9df7-0f2a504ca361)
