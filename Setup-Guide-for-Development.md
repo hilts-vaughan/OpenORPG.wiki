@@ -27,4 +27,4 @@ Setup the configuration for the OpenORPG.TypeScriptClient project.
 * Left click Properties at the bottom of the list.
 * Make sure that the Web tab is selected, and the content in it matches the image below.
 
-http://i.imgur.com/KtrawBn.png
+![](http://i.imgur.com/KtrawBn.png)
