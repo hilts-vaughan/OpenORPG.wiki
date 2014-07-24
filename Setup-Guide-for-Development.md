@@ -20,3 +20,11 @@ If you want to just run the client and server to check out the sample game, do t
 
 ![](http://i.imgur.com/aMGNZ14.png)
 
+
+Setup the configuration for the OpenORPG.TypeScriptClient project.
+
+* Right click on the OpenORPG.TypeScriptClient project.
+* Left click Properties at the bottom of the list.
+* Make sure that the Web tab is selected, and the content in it matches the image below.
+
+http://i.imgur.com/KtrawBn.png
