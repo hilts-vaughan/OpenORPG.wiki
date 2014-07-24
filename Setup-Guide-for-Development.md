@@ -6,4 +6,6 @@ Make sure you have all of the following installed before proceeding, you will ne
 * [Visual Studio Web Essentials](http://visualstudiogallery.msdn.microsoft.com/56633663-6799-41d7-9df7-0f2a504ca361)
 * [TypeScript](http://www.typescriptlang.org/)
 
-# Running and Getting Started
+# Setting Up
+
+Checkout the latest version of the code you want to use. If you are interested in running this for creating a game, checkout **master** or the latest release. If you are interested in developing code, checkout **development**. Master is considered the 'stable branch'. Nothing should be broken there, theoretically.
