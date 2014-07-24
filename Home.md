@@ -5,4 +5,4 @@ This wiki is the main source of documentation for **developers** working with (o
 
 # Quick Navigation
 
-* Setup Guide
+* [Setup Guide](https://github.com/hilts-vaughan/OpenORPG/wiki/Setup-Guide-for-Development)
