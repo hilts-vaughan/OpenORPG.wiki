@@ -9,3 +9,14 @@ Make sure you have all of the following installed before proceeding, you will ne
 # Setting Up
 
 Checkout the latest version of the code you want to use. If you are interested in running this for creating a game, checkout **master** or the latest release. If you are interested in developing code, checkout **development**. Master is considered the 'stable branch'. Nothing should be broken there, theoretically.
+
+## Running the game
+
+If you want to just run the client and server to check out the sample game, do the following:
+
+* Right click Solution "OpenORPG" in the Solution Explorer.
+* Left click Properties at the bottom of the list.
+* Fill out the startup projects to match that of the image below
+
+![](http://i.imgur.com/aMGNZ14.png)
+
