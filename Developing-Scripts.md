@@ -8,7 +8,9 @@ A combat script allows the behavior of a combat skill to be modified or the beha
 
 * Consider the weapon "Arrogant Spear", which should have a hidden ability that when the users HP is below 25% deals double damage. Given such a specific requirement, it is a good candidate to write a script for such a feature.
 * A monster when attacking has a random chance to inflict a status ailment when attacking. Let us say it chooses between three different ailments depending on your hitpoints. This is a complicated requirement and would be suited well for a script.
-* 
+* A skill that adds a status effect based on job class
 
 
 In many cases, scripts are generalized (adding status effects, damage modifiers upon certain conditions) so they can be reused. Check out the community scripts before rolling your own and consider contributing back your ideas. 
+
+Can't find what you need or just curious? Read on to "Developing Combat Scripts" or simply skip to "Assigning Scripts" if you have found something that will suit you and need help assigning it. 
