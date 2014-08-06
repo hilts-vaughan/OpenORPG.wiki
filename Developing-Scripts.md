@@ -14,3 +14,7 @@ A combat script allows the behavior of a combat skill to be modified or the beha
 In many cases, scripts are generalized (adding status effects, damage modifiers upon certain conditions) so they can be reused. Check out the community scripts before rolling your own and consider contributing back your ideas. 
 
 Can't find what you need or just curious? Read on to "Developing Combat Scripts" or simply skip to "Assigning Scripts" if you have found something that will suit you and need help assigning it. 
+
+## Developing Combat Scripts
+
+If you have decided you want to come up with a script on your own, this is the section. Make sure you have read the "Developer Setup Guide" and are ready to compile OpenORPG. You'll need to be able to do so to use Visual Studio and compile the scripts project.
